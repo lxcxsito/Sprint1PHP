@@ -100,11 +100,10 @@ function operation($x, $y, $operation): string
 
 
 # TASK 4
+## TASK 4 ARREGLADO
 
-function operation2($x, $y): void
+function operation3($y, $x = 10): void
 {
-    if ($x == null)
-        $x = 10;
     $num = $y;
 
     for ($i = 0; $i < $x; $i++) {
@@ -114,7 +113,8 @@ function operation2($x, $y): void
     }
 }
 
-operation2(null, 5);
+
+operation3(5);
 
 
 
